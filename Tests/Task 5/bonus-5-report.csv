@@ -1,0 +1,13 @@
+"company_id","company_name","sector_name","reports","avg_monthly_burn","runway_months","runway_status","invested_usd_to_date"
+2,"Birch Grid","Climate",3,45000.00,4.0,"critical",2000000.00
+7,"Grove Storage","Climate",3,25000.00,4.0,"critical",0
+9,"Iris Commerce","Fintech",3,30000.00,5.0,"critical",250000.00
+11,"Kite Security","Software",3,25000.00,6.0,"critical",350000.00
+5,"Ember Robotics","Software",3,50000.00,6.0,"watch",400000.00
+12,"Lumen Water","Climate",3,30000.00,6.7,"watch",0
+3,"Cobalt Health","Health",3,37666.67,8.0,"watch",1200000.00
+1,"Aster Cloud","Software",3,36666.67,13.9,"healthy",3500000.00
+4,"Dune Pay","Fintech",3,-10000.00,NULL,"not burning",600000.00
+10,"Juniper Maps","Software",3,0.00,NULL,"not burning",500000.00
+6,"Fjord Analytics","Software",2,30000.00,NULL,"insufficient data",700000.00
+8,"Harbor Bio","Health",0,NULL,NULL,"insufficient data",300000.00
